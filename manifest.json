@@ -1,0 +1,10 @@
+{
+  "name": "RadioActivos",
+  "short_name": "RadioActivos",
+  "start_url": "https://radioactivos.com/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "RadioActivos App",
+  "icons": []
+}
